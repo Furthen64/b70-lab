@@ -545,6 +545,26 @@
         "offload": "none"
       },
       "model_file_bytes": 22867452896
+    },
+    {
+      "id": "g31-server-q8-256k-opencode-live-2026-12-01",
+      "model": "Inkling-2-Mini",
+      "quantization": "UD-Q8_K_XL",
+      "backend": "SYCL",
+      "commit": null,
+      "hardware_profile": "b70-2026-11-24",
+      "graph": null,
+      "flash_attention": null,
+      "kv_cache": null,
+      "context_capacity": 262144,
+      "batch": null,
+      "microbatch": null,
+      "prefill_chunk": null,
+      "speculation": null,
+      "cpu_expert_offload": null,
+      "build": null,
+      "client_context_limit": 262144,
+      "notes": "Live OpenCode agent-conversation session using the Q8 launch script. The supplied backend log shows prompts up to 231,960 tokens; the user reports OpenCode compaction at about 232k / 89%, so 262,144 is the inferred client context limit. Exact server startup flags, KV precision, graph state, attention mode, chunk size, offload state, build identity and source commit were not present in this log excerpt and remain unknown. Keep separate from g31-context-q8-256k-seed1, which is a synthetic teacher-forced benchmark."
     }
   ]
 }
