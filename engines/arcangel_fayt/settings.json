@@ -565,6 +565,34 @@
       "build": null,
       "client_context_limit": 262144,
       "notes": "Live OpenCode agent-conversation session using the Q8 launch script. The supplied backend log shows prompts up to 231,960 tokens; the user reports OpenCode compaction at about 232k / 89%, so 262,144 is the inferred client context limit. Exact server startup flags, KV precision, graph state, attention mode, chunk size, offload state, build identity and source commit were not present in this log excerpt and remain unknown. Keep separate from g31-context-q8-256k-seed1, which is a synthetic teacher-forced benchmark."
+    },
+    {
+      "id": "g31-server-q4-256k-multimodal-2026-12-10",
+      "model": "Inkling-2-Mini",
+      "quantization": "UD-Q4_K_XL",
+      "backend": "SYCL",
+      "commit": null,
+      "hardware_profile": "b70-2026-11-24",
+      "graph": null,
+      "flash_attention": null,
+      "kv_cache": {
+        "bits": 8
+      },
+      "context_capacity": 262144,
+      "prefill_chunk": 256,
+      "speculation": null,
+      "build": {
+        "directory": "build-multimodal"
+      },
+      "environment": {
+        "INK_DOWNQ8": "0",
+        "INK_GUR": "1",
+        "INK_XMX": "1"
+      },
+      "projector": "mmproj-BF16.gguf",
+      "api_port": 8080,
+      "model_alias": "arcangel",
+      "notes": "Latest reported launcher from Dec 10 conversation. Association with live OpenCode logs inferred from session context; exact running binary commit, speculation and graph state not independently confirmed. Do not equate launcher configuration with verified runtime state. No independent numerical verification of live generation."
     }
   ]
 }
